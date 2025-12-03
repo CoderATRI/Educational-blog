@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduTech Blog</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f7f7f7; }
+    header { background: #2c3e50; padding: 20px; text-align: center; color: #fff; }
+    nav { background: #1f2d36; padding: 10px; }
+    nav a { color: #fff; margin: 0 15px; text-decoration: none; }
+    .container { width: 85%; margin: auto; padding: 20px; }
+    .post { background: #fff; padding: 20px; margin: 20px 0; border-radius: 10px; box-shadow: 0 0 5px rgba(0,0,0,0.1); }
+    .tags span { background: #27ae60; color: #fff; padding: 5px 10px; margin-right: 5px; border-radius: 5px; font-size: 14px; }
+    .comment-box { margin-top: 20px; }
+    .comment-box textarea { width: 100%; height: 100px; padding: 10px; }
+    .comment-box button { background: #2980b9; color: white; padding: 10px 20px; border: none; margin-top: 10px; border-radius: 5px; cursor: pointer; }
+    .sidebar { background: #fff; padding: 20px; border-radius: 10px; margin-top: 20px; box-shadow: 0 0 5px rgba(0,0,0,0.1); }
+    .flex { display: flex; gap: 30px; }
+    .categories ul, .recent-posts ul { list-style: none; padding: 0; }
+    .categories li, .recent-posts li { padding: 8px 0; border-bottom: 1px solid #ddd; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>EduTech Insights</h1>
+    <p>Technology • Health • Finance</p>
+  </header>
+
+  <nav>
+    <a href="#tech">Technology</a>
+    <a href="#health">Health</a>
+    <a href="#finance">Finance</a>
+    <a href="#about">About</a>
+  </nav>
+
+  <div class="container flex">
+    <div class="main-content" style="flex: 3;">
+      <div class="post" id="tech">
+        <h2>The Future of Artificial Intelligence</h2>
+        <p><strong>Category:</strong> Technology</p>
+        <div class="tags">
+          <span>AI</span>
+          <span>Machine Learning</span>
+          <span>Innovation</span>
+        </div>
+        <p>Artificial Intelligence is rapidly transforming industries, making machines smarter and improving decision-making... </p>
+
+        <div class="comment-box">
+          <h3>Leave a Comment</h3>
+          <textarea placeholder="Write your comment..."></textarea>
+          <button>Submit</button>
+        </div>
+      </div>
+
+      <div class="post" id="health">
+        <h2>Top 5 Tips for a Healthy Lifestyle</h2>
+        <p><strong>Category:</strong> Health</p>
+        <div class="tags">
+          <span>Fitness</span>
+          <span>Nutrition</span>
+          <span>Wellness</span>
+        </div>
+        <p>A healthy lifestyle begins with simple daily habits like proper sleep, balanced diet, and regular exercise...</p>
+
+        <div class="comment-box">
+          <h3>Leave a Comment</h3>
+          <textarea placeholder="Write your comment..."></textarea>
+          <button>Submit</button>
+        </div>
+      </div>
+
+      <div class="post" id="finance">
+        <h2>Beginner's Guide to Personal Finance</h2>
+        <p><strong>Category:</strong> Finance</p>
+        <div class="tags">
+          <span>Investing</span>
+          <span>Saving</span>
+          <span>Budgeting</span>
+        </div>
+        <p>Understanding savings, budgeting, and investments is the first step toward financial independence...</p>
+
+        <div class="comment-box">
+          <h3>Leave a Comment</h3>
+          <textarea placeholder="Write your comment..."></textarea>
+          <button>Submit</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="sidebar" style="flex: 1;">
+      <div class="categories">
+        <h3>Categories</h3>
+        <ul>
+          <li>Technology</li>
+          <li>Health</li>
+          <li>Finance</li>
+        </ul>
+      </div>
+
+      <div class="recent-posts" style="margin-top: 20px;">
+        <h3>Recent Posts</h3>
+        <ul>
+          <li>How VR is Changing Education</li>
+          <li>Benefits of Morning Exercise</li>
+          <li>Saving Money as a Student</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
